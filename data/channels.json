@@ -1,0 +1,947 @@
+{
+  "version": 3,
+  "channels": [
+    {
+      "id": "trt1",
+      "name": "TRT 1",
+      "category": "Ulusal",
+      "urls": [
+        "https://tv-trt1.medya.trt.com.tr/master.m3u8",
+        "https://tv-trt1-dai.medya.trt.com.tr/master.m3u8"
+      ],
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/8/85/TRT_1_logo_%282021-%29.svg",
+      "referer": "https://www.trtizle.com/"
+    },
+    {
+      "id": "trt2",
+      "name": "TRT 2",
+      "category": "Ulusal",
+      "urls": [
+        "https://tv-trt2.medya.trt.com.tr/master.m3u8"
+      ],
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/2/26/TRT_2_logo_%282019%29.svg",
+      "referer": "https://www.trtizle.com/"
+    },
+    {
+      "id": "trtturk",
+      "name": "TRT Turk",
+      "category": "Ulusal",
+      "urls": [
+        "https://tv-trtturk.medya.trt.com.tr/master.m3u8"
+      ],
+      "logo": "",
+      "referer": "https://www.trtizle.com/"
+    },
+    {
+      "id": "trtavaz",
+      "name": "TRT Avaz",
+      "category": "Ulusal",
+      "urls": [
+        "https://tv-trtavaz.medya.trt.com.tr/master.m3u8"
+      ],
+      "logo": "",
+      "referer": "https://www.trtizle.com/"
+    },
+    {
+      "id": "trtkurdi",
+      "name": "TRT Kurdi",
+      "category": "Ulusal",
+      "urls": [
+        "https://tv-trtkurdi.medya.trt.com.tr/master.m3u8"
+      ],
+      "logo": "",
+      "referer": "https://www.trtizle.com/"
+    },
+    {
+      "id": "atv",
+      "name": "ATV",
+      "category": "Ulusal",
+      "urls": [
+        "https://trkvz-live.ercdn.net/atvhd/atvhd.m3u8",
+        "https://yayin.turkuvazradyolar.com/atv/atv.m3u8"
+      ],
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/4/45/Atv_logo_2010.svg",
+      "referer": "https://www.atv.com.tr/"
+    },
+    {
+      "id": "kanald",
+      "name": "Kanal D",
+      "category": "Ulusal",
+      "urls": [
+        "https://demiroren-live.daioncdn.net/kanald/kanald.m3u8",
+        "https://live.duhnet.tv/S2/HLS_LIVE/kanaldnp/playlist.m3u8"
+      ],
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/4/43/Kanal_D_logo.svg",
+      "referer": "https://www.kanald.com.tr/"
+    },
+    {
+      "id": "showtv",
+      "name": "Show TV",
+      "category": "Ulusal",
+      "urls": [
+        "https://ciner-live.daioncdn.net/showtv/showtv.m3u8",
+        "https://rmnxow.ciner.com.tr/showtv/showtv.m3u8"
+      ],
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Show_TV_logo.svg",
+      "referer": "https://www.showtv.com.tr/"
+    },
+    {
+      "id": "startv",
+      "name": "Star TV",
+      "category": "Ulusal",
+      "urls": [
+        "https://dogus-live.daioncdn.net/startv/startv.m3u8",
+        "https://live.startv.com.tr/startv/startv.m3u8"
+      ],
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Star_TV_logo_2012.svg",
+      "referer": "https://www.startv.com.tr/"
+    },
+    {
+      "id": "tv8",
+      "name": "TV8",
+      "category": "Ulusal",
+      "urls": [
+        "https://tv8-live.daioncdn.net/tv8/tv8.m3u8",
+        "https://mn-nl.mncdn.com/tv8/tv8/playlist.m3u8"
+      ],
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/e/ea/TV8_logo.svg",
+      "referer": "https://www.tv8.com.tr/"
+    },
+    {
+      "id": "tv85",
+      "name": "TV8.5",
+      "category": "Ulusal",
+      "urls": [
+        "https://tv8-live.daioncdn.net/tv8bucuk/tv8bucuk.m3u8",
+        "https://mn-nl.mncdn.com/tv8bucuk/tv8bucuk/playlist.m3u8"
+      ],
+      "logo": "",
+      "referer": "https://www.tv8.com.tr/"
+    },
+    {
+      "id": "nowtv",
+      "name": "NOW",
+      "category": "Ulusal",
+      "urls": [
+        "https://uycyycheck.akamaized.net/live/disk1/nowtv/hls_fta/nowtv.m3u8",
+        "https://nowtv-live.daioncdn.net/nowtv/nowtv.m3u8"
+      ],
+      "logo": "",
+      "referer": "https://www.nowtv.com.tr/"
+    },
+    {
+      "id": "kanal7",
+      "name": "Kanal 7",
+      "category": "Ulusal",
+      "urls": [
+        "https://kanal7-live.daioncdn.net/kanal7/kanal7.m3u8",
+        "https://kanal7.blutv.com/blutv_kanal7_live/live.m3u8"
+      ],
+      "logo": "",
+      "referer": "https://www.kanal7.com/"
+    },
+    {
+      "id": "beyaztv",
+      "name": "Beyaz TV",
+      "category": "Ulusal",
+      "urls": [
+        "https://beyaztv-live.daioncdn.net/beyaztv/beyaztv.m3u8",
+        "https://beyaztv.blutv.com/blutv_beyaztv_live/live.m3u8"
+      ],
+      "logo": "",
+      "referer": "https://www.beyaztv.com.tr/"
+    },
+    {
+      "id": "teve2",
+      "name": "Teve2",
+      "category": "Ulusal",
+      "urls": [
+        "https://demiroren-live.daioncdn.net/teve2/teve2.m3u8",
+        "https://live.duhnet.tv/S2/HLS_LIVE/teve2np/playlist.m3u8"
+      ],
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Teve2_logo.svg",
+      "referer": "https://www.teve2.com.tr/"
+    },
+    {
+      "id": "tv360",
+      "name": "360",
+      "category": "Ulusal",
+      "urls": [
+        "https://turkmedya-live.ercdn.net/tv360/tv360.m3u8",
+        "https://mn-nl.mncdn.com/360/360/playlist.m3u8"
+      ],
+      "logo": "",
+      "referer": "https://www.tv360.com.tr/"
+    },
+    {
+      "id": "a2",
+      "name": "A2",
+      "category": "Ulusal",
+      "urls": [
+        "https://trkvz-live.ercdn.net/a2tv/a2tv.m3u8",
+        "https://yayin.turkuvazradyolar.com/a2tv/a2tv.m3u8"
+      ],
+      "logo": "",
+      "referer": "https://www.atv.com.tr/"
+    },
+    {
+      "id": "diyanettv",
+      "name": "Diyanet TV",
+      "category": "Ulusal",
+      "urls": [
+        "https://eustr73.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e17b0c82da.smil/playlist.m3u8",
+        "https://diyanettv-live.ercdn.net/diyanettv/diyanettv.m3u8"
+      ],
+      "logo": "",
+      "referer": "https://www.diyanet.tv/"
+    },
+    {
+      "id": "semerkandtv",
+      "name": "Semerkand TV",
+      "category": "Ulusal",
+      "urls": [
+        "https://semerkand-live.ercdn.net/semerkand/semerkand.m3u8"
+      ],
+      "logo": "",
+      "referer": "https://www.semerkand.tv/"
+    },
+    {
+      "id": "lalegultv",
+      "name": "Lalegul TV",
+      "category": "Ulusal",
+      "urls": [
+        "https://lalegul-live.ercdn.net/lalegul/lalegul.m3u8"
+      ],
+      "logo": "",
+      "referer": ""
+    },
+    {
+      "id": "kanalb",
+      "name": "Kanal B",
+      "category": "Ulusal",
+      "urls": [
+        "https://kanalb-live.ercdn.net/kanalb/kanalb.m3u8"
+      ],
+      "logo": "",
+      "referer": ""
+    },
+    {
+      "id": "showmax",
+      "name": "Show Max",
+      "category": "Ulusal",
+      "urls": [
+        "https://ciner-live.daioncdn.net/showmax/showmax.m3u8"
+      ],
+      "logo": "",
+      "referer": "https://www.showtv.com.tr/"
+    },
+    {
+      "id": "eurod",
+      "name": "Euro D",
+      "category": "Ulusal",
+      "urls": [
+        "https://demiroren-live.daioncdn.net/eurod/eurod.m3u8"
+      ],
+      "logo": "",
+      "referer": "https://www.kanald.com.tr/"
+    },
+    {
+      "id": "eurostar",
+      "name": "Euro Star",
+      "category": "Ulusal",
+      "urls": [
+        "https://dogus-live.daioncdn.net/eurostar/eurostar.m3u8"
+      ],
+      "logo": "",
+      "referer": "https://www.startv.com.tr/"
+    },
+    {
+      "id": "atvavrupa",
+      "name": "ATV Avrupa",
+      "category": "Ulusal",
+      "urls": [
+        "https://trkvz-live.ercdn.net/atvavrupa/atvavrupa.m3u8"
+      ],
+      "logo": "",
+      "referer": "https://www.atv.com.tr/"
+    },
+    {
+      "id": "trthaber",
+      "name": "TRT Haber",
+      "category": "Haber",
+      "urls": [
+        "https://tv-trthaber.medya.trt.com.tr/master.m3u8"
+      ],
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/1/1e/TRT_Haber_logo_%282020%29.svg",
+      "referer": "https://www.trthaber.com/"
+    },
+    {
+      "id": "cnnturk",
+      "name": "CNN Turk",
+      "category": "Haber",
+      "urls": [
+        "https://demiroren-live.daioncdn.net/cnnturk/cnnturk.m3u8",
+        "https://live.duhnet.tv/S2/HLS_LIVE/cnnturknp/playlist.m3u8"
+      ],
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/d/dd/CNN_Turk_logo.svg",
+      "referer": "https://www.cnnturk.com/"
+    },
+    {
+      "id": "ntv",
+      "name": "NTV",
+      "category": "Haber",
+      "urls": [
+        "https://dogus-live.daioncdn.net/ntv/ntv.m3u8",
+        "https://mn-nl.mncdn.com/ntv/ntv/playlist.m3u8"
+      ],
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/b/b5/NTV_logo.svg",
+      "referer": "https://www.ntv.com.tr/"
+    },
+    {
+      "id": "haberturk",
+      "name": "Haberturk",
+      "category": "Haber",
+      "urls": [
+        "https://ciner-live.daioncdn.net/haberturktv/haberturktv.m3u8",
+        "https://rmnxow.ciner.com.tr/haberturktv/haberturktv.m3u8"
+      ],
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Haberturk_TV_logo.svg",
+      "referer": "https://www.haberturk.com/"
+    },
+    {
+      "id": "ahaber",
+      "name": "A Haber",
+      "category": "Haber",
+      "urls": [
+        "https://trkvz-live.ercdn.net/ahaberhd/ahaberhd.m3u8",
+        "https://yayin.turkuvazradyolar.com/ahaber/ahaber.m3u8"
+      ],
+      "logo": "",
+      "referer": "https://www.ahaber.com.tr/"
+    },
+    {
+      "id": "sozcutv",
+      "name": "Sozcu TV",
+      "category": "Haber",
+      "urls": [
+        "https://szctv-live.ercdn.net/szctv/szctv.m3u8",
+        "https://sozcutv-live.daioncdn.net/sozcutv/sozcutv.m3u8"
+      ],
+      "logo": "",
+      "referer": "https://www.sozcu.com.tr/"
+    },
+    {
+      "id": "halktv",
+      "name": "Halk TV",
+      "category": "Haber",
+      "urls": [
+        "https://halktv-live.daioncdn.net/halktv/halktv.m3u8",
+        "https://mn-nl.mncdn.com/halktv/halktv/playlist.m3u8"
+      ],
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/9/96/Halk_TV_logo.svg",
+      "referer": "https://halktv.com.tr/"
+    },
+    {
+      "id": "tele1",
+      "name": "Tele1",
+      "category": "Haber",
+      "urls": [
+        "https://tele1-live.ercdn.net/tele1/tele1.m3u8",
+        "https://mn-nl.mncdn.com/tele1/tele1/playlist.m3u8"
+      ],
+      "logo": "",
+      "referer": "https://tele1.com.tr/"
+    },
+    {
+      "id": "krttv",
+      "name": "KRT TV",
+      "category": "Haber",
+      "urls": [
+        "https://krt-live.ercdn.net/krttv/krttv.m3u8",
+        "https://mn-nl.mncdn.com/krttv/krttv/playlist.m3u8"
+      ],
+      "logo": "",
+      "referer": "https://www.krttv.com.tr/"
+    },
+    {
+      "id": "haberglobal",
+      "name": "Haber Global",
+      "category": "Haber",
+      "urls": [
+        "https://haberglobal-live.daioncdn.net/haberglobal/haberglobal.m3u8",
+        "https://tv.haberglobal.com.tr/live/haberglobal.m3u8"
+      ],
+      "logo": "",
+      "referer": "https://haberglobal.com.tr/"
+    },
+    {
+      "id": "tv100",
+      "name": "TV100",
+      "category": "Haber",
+      "urls": [
+        "https://tv100-live.daioncdn.net/tv100/tv100.m3u8",
+        "https://mn-nl.mncdn.com/tv100/tv100/playlist.m3u8"
+      ],
+      "logo": "",
+      "referer": "https://www.tv100.com/"
+    },
+    {
+      "id": "bloomberght",
+      "name": "Bloomberg HT",
+      "category": "Haber",
+      "urls": [
+        "https://ciner-live.daioncdn.net/bloomberght/bloomberght.m3u8"
+      ],
+      "logo": "",
+      "referer": "https://www.bloomberght.com/"
+    },
+    {
+      "id": "ekoturk",
+      "name": "Ekoturk",
+      "category": "Haber",
+      "urls": [
+        "https://ekoturk-live.ercdn.net/ekoturk/ekoturk.m3u8"
+      ],
+      "logo": "",
+      "referer": "https://www.ekoturk.com/"
+    },
+    {
+      "id": "apara",
+      "name": "A Para",
+      "category": "Haber",
+      "urls": [
+        "https://trkvz-live.ercdn.net/aparahd/aparahd.m3u8",
+        "https://yayin.turkuvazradyolar.com/apara/apara.m3u8"
+      ],
+      "logo": "",
+      "referer": "https://www.apara.com.tr/"
+    },
+    {
+      "id": "ulusalkanal",
+      "name": "Ulusal Kanal",
+      "category": "Haber",
+      "urls": [
+        "https://ulusalkanal-live.ercdn.net/ulusalkanal/ulusalkanal.m3u8",
+        "https://mn-nl.mncdn.com/ulusalkanal/ulusalkanal/playlist.m3u8"
+      ],
+      "logo": "",
+      "referer": "https://www.ulusal.com.tr/"
+    },
+    {
+      "id": "benguturk",
+      "name": "Benguturk",
+      "category": "Haber",
+      "urls": [
+        "https://benguturk-live.ercdn.net/benguturk/benguturk.m3u8",
+        "https://mn-nl.mncdn.com/benguturk/benguturk/playlist.m3u8"
+      ],
+      "logo": "",
+      "referer": ""
+    },
+    {
+      "id": "tvnet",
+      "name": "TVNET",
+      "category": "Haber",
+      "urls": [
+        "https://tvnet-live.ercdn.net/tvnet/tvnet.m3u8"
+      ],
+      "logo": "",
+      "referer": "https://www.tvnet.com.tr/"
+    },
+    {
+      "id": "liderhaber",
+      "name": "Lider Haber",
+      "category": "Haber",
+      "urls": [
+        "https://liderhaber-live.ercdn.net/liderhaber/liderhaber.m3u8"
+      ],
+      "logo": "",
+      "referer": ""
+    },
+    {
+      "id": "ulketv",
+      "name": "Ulke TV",
+      "category": "Haber",
+      "urls": [
+        "https://ulketv-live.daioncdn.net/ulketv/ulketv.m3u8",
+        "https://ulketv.blutv.com/blutv_ulketv_live/live.m3u8"
+      ],
+      "logo": "",
+      "referer": "https://www.ulketv.com.tr/"
+    },
+    {
+      "id": "kanal24",
+      "name": "Kanal 24",
+      "category": "Haber",
+      "urls": [
+        "https://turkmedya-live.ercdn.net/tv24/tv24.m3u8",
+        "https://mn-nl.mncdn.com/tv24/tv24/playlist.m3u8"
+      ],
+      "logo": "",
+      "referer": "https://www.yirmidort.tv/"
+    },
+    {
+      "id": "tgrthaber",
+      "name": "TGRT Haber",
+      "category": "Haber",
+      "urls": [
+        "https://tgrt-live.ercdn.net/tgrthaber/tgrthaber.m3u8"
+      ],
+      "logo": "",
+      "referer": "https://www.tgrthaber.com.tr/"
+    },
+    {
+      "id": "flashhaber",
+      "name": "Flash Haber",
+      "category": "Haber",
+      "urls": [
+        "https://flashhaber-live.ercdn.net/flashhaber/flashhaber.m3u8"
+      ],
+      "logo": "",
+      "referer": ""
+    },
+    {
+      "id": "trtworld",
+      "name": "TRT World",
+      "category": "Haber",
+      "urls": [
+        "https://tv-trtworld.medya.trt.com.tr/master.m3u8"
+      ],
+      "logo": "",
+      "referer": "https://www.trtworld.com/"
+    },
+    {
+      "id": "akittv",
+      "name": "Akit TV",
+      "category": "Haber",
+      "urls": [
+        "https://akittv-live.ercdn.net/akittv/akittv.m3u8"
+      ],
+      "logo": "",
+      "referer": ""
+    },
+    {
+      "id": "tgrteu",
+      "name": "TGRT EU",
+      "category": "Haber",
+      "urls": [
+        "https://tgrt-live.ercdn.net/tgrteu/tgrteu.m3u8"
+      ],
+      "logo": "",
+      "referer": ""
+    },
+    {
+      "id": "trtspor",
+      "name": "TRT Spor",
+      "category": "Spor",
+      "urls": [
+        "https://tv-trtspor1.medya.trt.com.tr/master.m3u8"
+      ],
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/e/e1/TRT_Spor_logo_%282020%29.svg",
+      "referer": "https://www.trtspor.com.tr/"
+    },
+    {
+      "id": "trtsporyildiz",
+      "name": "TRT Spor Yildiz",
+      "category": "Spor",
+      "urls": [
+        "https://tv-trtspor2.medya.trt.com.tr/master.m3u8"
+      ],
+      "logo": "",
+      "referer": "https://www.trtspor.com.tr/"
+    },
+    {
+      "id": "aspor",
+      "name": "A Spor",
+      "category": "Spor",
+      "urls": [
+        "https://trkvz-live.ercdn.net/asporhd/asporhd.m3u8",
+        "https://yayin.turkuvazradyolar.com/aspor/aspor.m3u8"
+      ],
+      "logo": "",
+      "referer": "https://www.aspor.com.tr/"
+    },
+    {
+      "id": "fbtv",
+      "name": "FB TV",
+      "category": "Spor",
+      "urls": [
+        "https://fbtv-live.ercdn.net/fbtv/fbtv.m3u8",
+        "https://mn-nl.mncdn.com/fbtv/fbtv/playlist.m3u8"
+      ],
+      "logo": "",
+      "referer": "https://www.fenerbahce.org/"
+    },
+    {
+      "id": "gstv",
+      "name": "GS TV",
+      "category": "Spor",
+      "urls": [
+        "https://gstv-live.ercdn.net/gstv/gstv.m3u8",
+        "https://mn-nl.mncdn.com/gstv/gstv/playlist.m3u8"
+      ],
+      "logo": "",
+      "referer": "https://www.galatasaray.org/"
+    },
+    {
+      "id": "bjktv",
+      "name": "BJK TV",
+      "category": "Spor",
+      "urls": [
+        "https://bjktv-live.ercdn.net/bjktv/bjktv.m3u8",
+        "https://mn-nl.mncdn.com/bjktv/bjktv/playlist.m3u8"
+      ],
+      "logo": "",
+      "referer": "https://bjk.com.tr/"
+    },
+    {
+      "id": "sportstv",
+      "name": "Sports TV",
+      "category": "Spor",
+      "urls": [
+        "https://live.sportstv.com.tr/hls/low/sportstv.m3u8",
+        "https://sportstv-live.ercdn.net/sportstv/sportstv.m3u8"
+      ],
+      "logo": "",
+      "referer": "https://www.sportstv.com.tr/"
+    },
+    {
+      "id": "tjktv",
+      "name": "TJK TV",
+      "category": "Spor",
+      "urls": [
+        "https://tjktv-live.tjk.org/tjktv.m3u8"
+      ],
+      "logo": "",
+      "referer": "https://www.tjk.org/"
+    },
+    {
+      "id": "htspor",
+      "name": "HT Spor",
+      "category": "Spor",
+      "urls": [
+        "https://ciner-live.daioncdn.net/htspor/htspor.m3u8"
+      ],
+      "logo": "",
+      "referer": "https://www.haberturk.com/"
+    },
+    {
+      "id": "beinsportshaber",
+      "name": "beIN Sports Haber",
+      "category": "Spor",
+      "urls": [
+        "https://beinsportshaber-live.daioncdn.net/beinsportshaber/beinsportshaber.m3u8"
+      ],
+      "logo": "",
+      "referer": "https://beinsports.com.tr/"
+    },
+    {
+      "id": "tlc",
+      "name": "TLC",
+      "category": "Belgesel",
+      "urls": [
+        "https://dogus-live.daioncdn.net/tlc/tlc.m3u8",
+        "https://mn-nl.mncdn.com/tlc/tlc/playlist.m3u8"
+      ],
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/7/74/TLC_Logo.svg",
+      "referer": "https://www.tlctv.com.tr/"
+    },
+    {
+      "id": "dmax",
+      "name": "DMAX",
+      "category": "Belgesel",
+      "urls": [
+        "https://dogus-live.daioncdn.net/dmax/dmax.m3u8",
+        "https://mn-nl.mncdn.com/dmax/dmax/playlist.m3u8"
+      ],
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/6/63/DMAX_Logo_2016.svg",
+      "referer": "https://www.dmax.com.tr/"
+    },
+    {
+      "id": "trtbelgesel",
+      "name": "TRT Belgesel",
+      "category": "Belgesel",
+      "urls": [
+        "https://tv-trtbelgesel.medya.trt.com.tr/master.m3u8"
+      ],
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/8/87/TRT_Belgesel_logo_%282019%29.svg",
+      "referer": "https://www.trtbelgesel.com.tr/"
+    },
+    {
+      "id": "yabantv",
+      "name": "Yaban TV",
+      "category": "Belgesel",
+      "urls": [
+        "https://yabantv-live.daioncdn.net/yabantv/yabantv.m3u8",
+        "https://mn-nl.mncdn.com/yabantv/yabantv/playlist.m3u8"
+      ],
+      "logo": "",
+      "referer": "https://www.yabantv.com/"
+    },
+    {
+      "id": "ciftcitv",
+      "name": "Ciftci TV",
+      "category": "Belgesel",
+      "urls": [
+        "https://ciftcitv-live.ercdn.net/ciftcitv/ciftcitv.m3u8",
+        "https://mn-nl.mncdn.com/ciftcitv/ciftcitv/playlist.m3u8"
+      ],
+      "logo": "",
+      "referer": ""
+    },
+    {
+      "id": "tarimtv",
+      "name": "Tarim TV",
+      "category": "Belgesel",
+      "urls": [
+        "https://yayin.tarimtv.gov.tr/live/tarimtv/playlist.m3u8",
+        "https://tarimtv-live.ercdn.net/tarimtv/tarimtv.m3u8"
+      ],
+      "logo": "",
+      "referer": "https://www.tarimtv.gov.tr/"
+    },
+    {
+      "id": "tgrtbelgesel",
+      "name": "TGRT Belgesel",
+      "category": "Belgesel",
+      "urls": [
+        "https://tgrt-live.ercdn.net/tgrtbelgesel/tgrtbelgesel.m3u8"
+      ],
+      "logo": "",
+      "referer": ""
+    },
+    {
+      "id": "berekettv",
+      "name": "Bereket TV",
+      "category": "Belgesel",
+      "urls": [
+        "https://berekettv-live.ercdn.net/berekettv/berekettv.m3u8"
+      ],
+      "logo": "",
+      "referer": ""
+    },
+    {
+      "id": "agrotv",
+      "name": "Agro TV",
+      "category": "Belgesel",
+      "urls": [
+        "https://agrotv-live.ercdn.net/agrotv/agrotv.m3u8"
+      ],
+      "logo": "",
+      "referer": ""
+    },
+    {
+      "id": "trtcocuk",
+      "name": "TRT Cocuk",
+      "category": "Cocuk",
+      "urls": [
+        "https://tv-trtcocuk.medya.trt.com.tr/master.m3u8"
+      ],
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/3/38/TRT_%C3%87ocuk_logo_%282021%29.svg",
+      "referer": "https://www.trtcocuk.net.tr/"
+    },
+    {
+      "id": "minikago",
+      "name": "MinikaGO",
+      "category": "Cocuk",
+      "urls": [
+        "https://trkvz-live.ercdn.net/minikago/minikago.m3u8"
+      ],
+      "logo": "",
+      "referer": "https://www.minikago.com.tr/"
+    },
+    {
+      "id": "minikacocuk",
+      "name": "MinikaCocuk",
+      "category": "Cocuk",
+      "urls": [
+        "https://trkvz-live.ercdn.net/minikacocuk/minikacocuk.m3u8"
+      ],
+      "logo": "",
+      "referer": "https://www.minikacocuk.com.tr/"
+    },
+    {
+      "id": "cartoonnetwork",
+      "name": "Cartoon Network",
+      "category": "Cocuk",
+      "urls": [
+        "https://demiroren-live.daioncdn.net/cartoonnetwork/cartoonnetwork.m3u8",
+        "https://live.duhnet.tv/S2/HLS_LIVE/cartoonnetworknp/playlist.m3u8"
+      ],
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/8/80/Cartoon_Network_2010_logo.svg",
+      "referer": "https://www.cartoonnetwork.com.tr/"
+    },
+    {
+      "id": "trteba",
+      "name": "TRT EBA",
+      "category": "Cocuk",
+      "urls": [
+        "https://tv-trteba.medya.trt.com.tr/master.m3u8"
+      ],
+      "logo": "",
+      "referer": "https://www.trtizle.com/"
+    },
+    {
+      "id": "kralpop",
+      "name": "Kral Pop",
+      "category": "Muzik",
+      "urls": [
+        "https://dogus-live.daioncdn.net/kralpoptv/kralpoptv.m3u8",
+        "https://mn-nl.mncdn.com/kralpoptv/kralpoptv/playlist.m3u8"
+      ],
+      "logo": "",
+      "referer": "https://www.kralmuzik.com.tr/"
+    },
+    {
+      "id": "kraltv",
+      "name": "Kral TV",
+      "category": "Muzik",
+      "urls": [
+        "https://dogus-live.daioncdn.net/kraltv/kraltv.m3u8",
+        "https://mn-nl.mncdn.com/kraltv/kraltv/playlist.m3u8"
+      ],
+      "logo": "",
+      "referer": "https://www.kralmuzik.com.tr/"
+    },
+    {
+      "id": "powerturk",
+      "name": "PowerTurk TV",
+      "category": "Muzik",
+      "urls": [
+        "https://livetv.powerapp.com.tr/powerturkTV/powerturkhd.smil/playlist.m3u8"
+      ],
+      "logo": "",
+      "referer": "https://www.powerapp.com.tr/"
+    },
+    {
+      "id": "powertv",
+      "name": "Power TV",
+      "category": "Muzik",
+      "urls": [
+        "https://livetv.powerapp.com.tr/powerTV/powerhd.smil/playlist.m3u8"
+      ],
+      "logo": "",
+      "referer": "https://www.powerapp.com.tr/"
+    },
+    {
+      "id": "number1turk",
+      "name": "Number1 Turk",
+      "category": "Muzik",
+      "urls": [
+        "https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e189b79346.smil/playlist.m3u8"
+      ],
+      "logo": "",
+      "referer": "https://www.numberone.com.tr/"
+    },
+    {
+      "id": "nr1tv",
+      "name": "NR1 TV",
+      "category": "Muzik",
+      "urls": [
+        "https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e186787918.smil/playlist.m3u8"
+      ],
+      "logo": "",
+      "referer": "https://www.numberone.com.tr/"
+    },
+    {
+      "id": "dreamturk",
+      "name": "Dream Turk",
+      "category": "Muzik",
+      "urls": [
+        "https://demiroren-live.daioncdn.net/dreamturk/dreamturk.m3u8"
+      ],
+      "logo": "",
+      "referer": "https://www.dreamturk.com.tr/"
+    },
+    {
+      "id": "trtmuzik",
+      "name": "TRT Muzik",
+      "category": "Muzik",
+      "urls": [
+        "https://tv-trtmuzik.medya.trt.com.tr/master.m3u8"
+      ],
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/1/13/TRT_M%C3%BCzik_logo_%282021%29.svg",
+      "referer": "https://www.trtmuzik.net.tr/"
+    },
+    {
+      "id": "tatlisestv",
+      "name": "Tatlises TV",
+      "category": "Muzik",
+      "urls": [
+        "https://tatlisestv-live.ercdn.net/tatlisestv/tatlisestv.m3u8"
+      ],
+      "logo": "",
+      "referer": ""
+    },
+    {
+      "id": "olaytv",
+      "name": "Olay TV",
+      "category": "Yerel",
+      "urls": [
+        "https://olaytv-live.ercdn.net/olaytv/olaytv.m3u8"
+      ],
+      "logo": "",
+      "referer": ""
+    },
+    {
+      "id": "bursaastv",
+      "name": "Bursa AS TV",
+      "category": "Yerel",
+      "urls": [
+        "https://astv-live.ercdn.net/astv/astv.m3u8"
+      ],
+      "logo": "",
+      "referer": ""
+    },
+    {
+      "id": "kocaelitv",
+      "name": "Kocaeli TV",
+      "category": "Yerel",
+      "urls": [
+        "https://kocaelitv-live.ercdn.net/kocaelitv/kocaelitv.m3u8"
+      ],
+      "logo": "",
+      "referer": ""
+    },
+    {
+      "id": "konyatv",
+      "name": "Konya TV",
+      "category": "Yerel",
+      "urls": [
+        "https://kontv-live.ercdn.net/kontv/kontv.m3u8"
+      ],
+      "logo": "",
+      "referer": ""
+    },
+    {
+      "id": "caytv",
+      "name": "Cay TV",
+      "category": "Yerel",
+      "urls": [
+        "https://caytv-live.ercdn.net/caytv/caytv.m3u8"
+      ],
+      "logo": "",
+      "referer": ""
+    },
+    {
+      "id": "mavikaradeniz",
+      "name": "Mavi Karadeniz TV",
+      "category": "Yerel",
+      "urls": [
+        "https://mavikaradeniz-live.ercdn.net/mavikaradeniz/mavikaradeniz.m3u8"
+      ],
+      "logo": "",
+      "referer": ""
+    },
+    {
+      "id": "kanalv",
+      "name": "Kanal V",
+      "category": "Yerel",
+      "urls": [
+        "https://kanalv-live.ercdn.net/kanalv/kanalv.m3u8"
+      ],
+      "logo": "",
+      "referer": ""
+    }
+  ]
+}

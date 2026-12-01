@@ -1,0 +1,2 @@
+pywebview>=5.0
+pychromecast>=13.0.0

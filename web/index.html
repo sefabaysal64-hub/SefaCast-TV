@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>SefaCast-TV</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<svg class="hidden" aria-hidden="true">
+  <symbol id="i-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M18 6L6 18M6 6l12 12"/></symbol>
+  <symbol id="i-gear" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.6.86 1 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></symbol>
+  <symbol id="i-cast" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 16.1A5 5 0 0 1 5.9 20M2 12.05A9 9 0 0 1 9.95 20M2 8V6a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-6"/><line x1="2" y1="20" x2="2.01" y2="20"/></symbol>
+  <symbol id="i-edit" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></symbol>
+  <symbol id="i-back" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M19 12H5M12 19l-7-7 7-7"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3.6 9h16.8M3.6 15h16.8M12 3a14.5 14.5 0 0 1 0 18M12 3a14.5 14.5 0 0 0 0 18"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 17v5M9 10.76a2 2 0 0 1-1.11 1.79l-1.78.9A2 2 0 0 0 5 15.24V16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-.76a2 2 0 0 0-1.11-1.79l-1.78-.9A2 2 0 0 1 15 10.76V7a1 1 0 0 1 1-1 2 2 0 0 0 0-4H8a2 2 0 0 0 0 4 1 1 0 0 1 1 1z"/></symbol>
+  <symbol id="i-mini" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><rect x="12" y="12" width="7" height="7" rx="1" fill="currentColor"/></symbol>
+  <symbol id="i-full" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 3H5a2 2 0 0 0-2 2v3m18 0V5a2 2 0 0 0-2-2h-3m0 18h3a2 2 0 0 0 2-2v-3M3 16v3a2 2 0 0 0 2 2h3"/></symbol>
+  <symbol id="i-tv" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="14" rx="2"/><path d="M8 21h8M12 18v3"/></symbol>
+</svg>
+<div id="app">
+  <header class="topbar">
+    <div class="brand"><span class="dot"></span>SefaCast<b>-TV</b></div>
+    <div id="homeCastBanner" class="home-cast hidden"><span class="hc-dot"></span><span id="homeCastText">TV'de Oynatiliyor</span><button id="btnHomeRemote" class="hc-btn">Kumanda</button><button id="btnHomeCastStop" class="hc-stop">TV Baglantisini Kes</button></div>
+    <div class="search"><input id="search" type="text" placeholder="Kanal ara... (Ctrl+F)" autocomplete="off" spellcheck="false"><button id="btnClear" class="clear hidden"><svg width="15" height="15"><use href="#i-x"/></svg></button></div>
+    <button id="btnTopSync" class="btn-top"><svg width="15" height="15"><use href="#i-globe"/></svg><span>Guncel Turksat Listesini Cek</span></button>
+    <button id="btnAddChannel" class="btn-top-accent"><svg width="15" height="15"><use href="#i-plus"/></svg><span>Kanal Ekle</span></button>
+    <button id="btnSettings" class="btn-top"><svg width="15" height="15"><use href="#i-gear"/></svg><span>Ayarlar</span></button>
+  </header>
+
+  <main id="home">
+    <section id="quick"></section>
+    <div class="tabs-bar"><nav id="tabs" class="tabs"></nav><div class="tabs-tools"><button id="btnOnlyAlive" class="chip-toggle">Sadece Calisan Kanallar</button><div id="probeBanner" class="probe-pill hidden">Kanallar taraniyor...</div></div></div>
+    <section id="grid" class="grid"></section>
+  </main>
+
+  <div id="dim"></div>
+
+  <section id="player" class="hidden">
+    <video id="video" playsinline></video>
+    <div class="p-top">
+      <button id="btnBack" class="ctl-btn"><svg width="15" height="15"><use href="#i-back"/></svg><span>Geri</span></button>
+      <div class="p-title hide-mini"><span id="pName"></span><span id="pBadge" class="badge">BAGLANIYOR</span></div>
+      <div class="spacer"></div>
+      <select id="dspSelect" class="sleep-sel hide-mini" title="Ses Modu / Ekolayzer"><option value="std">Ses: Standart</option><option value="dolby">Ses: Dolby Sinema</option><option value="stadium">Ses: Stadyum Spor</option><option value="night">Ses: Gece Modu</option></select>
+      <select id="sleepSelect" class="sleep-sel hide-mini"><option value="0">Uyku: Kapali</option><option value="15">Uyku: 15 dk</option><option value="30">Uyku: 30 dk</option><option value="60">Uyku: 60 dk</option></select>
+      <span id="sleepLeft" class="sleep-left hidden hide-mini"></span>
+      <button id="btnPEdit" class="ctl-btn hide-mini"><svg width="14" height="14"><use href="#i-edit"/></svg><span>Duzenle</span></button>
+      <button id="btnPStar" class="icon-btn hide-mini" title="Favori"></button>
+      <button id="btnPSettings" class="ctl-btn hide-mini"><svg width="14" height="14"><use href="#i-gear"/></svg><span>Ayarlar</span></button>
+    </div>
+
+    <div id="spinner" class="spinner hidden"></div>
+    <div id="errBox" class="err hidden">
+      <div class="err-ico"><svg viewBox="0 0 24 24" width="38" height="38" fill="none" stroke="#38BDF8" stroke-width="2"><path d="M5 12.55a11 11 0 0 1 14.08 0M1.42 9a16 16 0 0 1 21.16 0M8.53 16.11a6 6 0 0 1 6.95 0M12 20h.01"/></svg></div>
+      <h3>Yayin Baglantisi Bekleniyor</h3><p id="errMsg"></p><p class="muted">Yayin otomatik olarak yeniden denenmeye devam ediyor.</p>
+      <button id="btnRetry" class="btn">Simdi yeniden dene</button>
+    </div>
+
+    <div id="castBar" class="cast-bar hidden">
+      <div class="cast-status"><span class="cast-pulse"><svg width="22" height="22"><use href="#i-tv"/></svg></span><div><div class="cast-title">TV'de Oynatiliyor: <b id="castDevName"></b> (PC Sesi Kapali)</div><div class="cast-sub" id="castChSub"></div></div></div>
+      <div class="cast-controls">
+        <button id="btnCastPrev" class="cast-btn">Onceki</button><button id="btnCastPause" class="cast-btn primary">Duraklat</button><button id="btnCastNext" class="cast-btn">Sonraki</button>
+        <div class="cast-vol"><button id="btnCastMute" class="icon-btn"></button><button id="btnCastVolDown" class="icon-btn txt">-</button><input id="castVol" type="range" min="0" max="100" value="50"><span id="castVolPct" class="muted">50%</span><button id="btnCastVolUp" class="icon-btn txt">+</button></div>
+        <button id="btnCastStop" class="cast-btn stop">TV Baglantisini Tamamen Kes</button>
+      </div>
+    </div>
+
+    <button id="btnLive" class="live-btn hidden"><span class="live-dot"></span><span>Canli Yayina Don</span></button>
+    <div id="osd" class="osd"></div>
+
+    <div class="p-bottom-wrap">
+      <div class="timeline-row hide-mini">
+        <span id="seekTime" class="seek-time"><span class="live-dot"></span>CANLI</span>
+        <div class="seek-wrap"><div id="seekTip" class="seek-tip hidden">00:00</div><input id="seekBar" type="range" min="0" max="1000" value="1000"></div>
+        <button id="btnSeekLiveBadge" class="seek-live-badge"><span class="live-dot"></span>CANLI</button>
+      </div>
+      <div class="p-bottom">
+        <button id="btnPlayPause" class="icon-btn"></button><button id="btnMute" class="icon-btn"></button><input id="vol" type="range" min="0" max="100" value="80">
+        <button id="btnBack30" class="icon-btn txt hide-mini">-30s</button><button id="btnBack15" class="icon-btn txt hide-mini">-15s</button><button id="btnFwd15" class="icon-btn txt hide-mini">+15s</button>
+        <div class="spacer"></div><select id="quality" class="hide-mini"></select>
+        <button id="btnQuickCast" class="ctl-btn quick-cast hidden hide-mini"><svg width="14" height="14"><use href="#i-cast"/></svg><span id="quickCastLbl">Son TV</span></button>
+        <button id="btnCast" class="ctl-btn accent hide-mini"><svg width="14" height="14"><use href="#i-cast"/></svg><span>TV'ye Yansit</span></button>
+        <button id="btnTop" class="icon-btn hide-mini" title="Her zaman ustte"><svg width="15" height="15"><use href="#i-pin"/></svg></button>
+        <button id="btnMini" class="ctl-btn"><svg width="14" height="14"><use href="#i-mini"/></svg><span>Mini Mod</span></button>
+        <button id="btnFull" class="icon-btn hide-mini" title="Tam ekran"><svg width="15" height="15"><use href="#i-full"/></svg></button>
+      </div>
+    </div>
+  </section>
+
+  <div id="castModal" class="modal hidden">
+    <div class="modal-card modal-wide">
+      <div class="modal-head">
+        <h2>Evrensel TV Yansitma (5 Katmanli Kesif)</h2>
+        <div class="modal-head-actions"><button id="btnBrandHelp" class="btn-chip">TV Marka Yardimi</button><button id="btnNetStatus" class="btn-chip">Ag Durumu</button><button id="btnCastClose" class="icon-btn"><svg width="17" height="17"><use href="#i-x"/></svg></button></div>
+      </div>
+      <div id="brandHelpBox" class="net-box hidden"><b>Marka Bazli Hizli Baglanti Rehberi:</b><ul class="help-list"><li><b>Arcelik / Beko / Grundig:</b> <i>Kaynaklar</i> veya <i>Ayarlar &gt; Ag &gt; DLNA / Mirashare</i> acin.</li><li><b>Vestel / Regal / Sunny / Onvo:</b> <i>Ayarlar &gt; Ag &gt; Medya Paylasimi / DLNA</i> acin.</li><li><b>Samsung (Tizen):</b> TV ekraninda <i>Izin Ver</i> onayini verin.</li><li><b>LG (webOS):</b> <i>LG Connect Apps</i> acin ve PIN/Onay sekmesinden eslestirin.</li><li><b>Android TV / Google TV / TCL / Xiaomi / Philips / Sony:</b> Otomatik <i>Chromecast</i> olarak cikar.</li></ul></div>
+      <div id="netBox" class="net-box hidden"></div>
+      <div class="cast-tabs">
+        <button class="ctab active" data-ctab="saved">Kayitli Cihazlarim</button><button class="ctab" data-ctab="auto">Yakindan: 5 Katmanli Tara</button><button class="ctab" data-ctab="pair">PIN / Onay</button><button class="ctab" data-ctab="manual">Manuel IP</button><button class="ctab" data-ctab="browser">Yerel TV (/tv)</button><button class="ctab" data-ctab="remote">Uzaktan Oda Kodu</button>
+      </div>
+      <div id="paneSaved" class="cast-pane"><div id="savedTvList" class="dev-list"></div><div class="pane-actions"><button id="btnRefreshSaved" class="btn-ghost">Durumlari Yenile</button><button id="btnGoScan" class="btn">Agda Yeni TV Ara</button></div></div>
+      <div id="paneAuto" class="cast-pane hidden"><div id="castScanning" class="scan-bar hidden"><span class="mini-spin"></span><span>mDNS, 3-burst SSDP/DIAL, Alt Ag Portlari ve ARP MAC taraniyor...</span></div><div id="castDevices" class="dev-list"></div><div class="pane-actions"><button id="btnRescan" class="btn-ghost">Tekrar Tara</button></div></div>
+      <div id="panePair" class="cast-pane hidden"><p class="muted" style="margin-bottom:.7rem">Samsung (Tizen) veya LG (webOS) TV IP adresini girin.</p><div class="manual-ip" style="margin-bottom:.6rem"><input id="pairIp" type="text" placeholder="192.168.1.45"></div><div class="pane-actions" style="margin-bottom:.8rem"><button id="btnPairPrompt" class="btn">Ekran Onayi ile Eslestir</button><button id="btnPairPinMode" class="btn-ghost">PIN Kodu ile Eslestir</button></div><div id="pinBox" class="pin-box hidden"><label class="f-row"><span>TV Ekranindaki PIN</span><div class="manual-ip"><input id="pairPinInput" type="text" maxlength="8"><button id="btnPairPinSubmit" class="btn">Dogrula</button></div></label></div><div id="pairMsg" class="muted"></div></div>
+      <div id="paneManual" class="cast-pane hidden"><p class="muted" style="margin-bottom:.7rem">TV yerel IP adresini girin.</p><div class="manual-ip"><input id="manualIp" type="text" placeholder="192.168.1.45 veya 192.168.1.45:8009"><button id="btnManualConnect" class="btn">Baglan ve Yansit</button></div></div>
+      <div id="paneBrowser" class="cast-pane hidden"><p class="muted" style="margin-bottom:.7rem">Ayni Wi-Fi'daki TV tarayicisindan acin:</p><div class="browser-grid"><div id="qrBox" class="qr-box"></div><div class="browser-info"><div class="muted">Yerel TV Adresi:</div><div id="tvWebUrl" class="url-pill">http://...</div><div class="pane-actions" style="margin-top:.6rem"><button id="btnCopyTvUrl" class="btn-ghost">Kopyala</button><button id="btnStartBrowserCast" class="btn">Yayini Baslat</button></div></div></div></div>
+      <div id="paneRemote" class="cast-pane hidden"><p class="muted" style="margin-bottom:.7rem">Farkli agdaki aliciya 6 haneli Oda Kodunu girin:</p><div class="browser-grid"><div id="remoteQrBox" class="qr-box"></div><div class="browser-info"><div class="muted">Oda Kodu:</div><div class="room-row"><div id="roomCodeDisplay" class="room-code">------</div><button id="btnNewRoomCode" class="btn-ghost">Yeni Kod</button></div><div class="muted" style="margin-top:.5rem">Alici Adresi:</div><div id="remoteWebUrl" class="url-pill">http://...</div><div class="pane-actions" style="margin-top:.6rem"><button id="btnCopyRemoteCode" class="btn-ghost">Kodu Kopyala</button><button id="btnStartRemoteCast" class="btn">Uzaktan Yayini Baslat</button></div></div></div></div>
+    </div>
+  </div>
+
+  <div id="channelModal" class="modal hidden">
+    <div class="modal-card">
+      <div class="modal-head"><h2 id="chModalTitle">Yeni Kanal / M3U8 Ekle</h2><button id="btnChClose" class="icon-btn"><svg width="17" height="17"><use href="#i-x"/></svg></button></div>
+      <form id="chForm" class="ch-form">
+        <input type="hidden" id="chId"><label class="f-row"><span>Kanal Adi</span><input type="text" id="chName" required></label>
+        <label class="f-row"><span>Kategori</span><select id="chCat"><option value="Ulusal">Ulusal</option><option value="Haber">Haber</option><option value="Spor">Spor</option><option value="Belgesel">Belgesel</option><option value="Cocuk">Cocuk</option><option value="Muzik">Muzik</option><option value="Yerel">Yerel</option></select></label>
+        <label class="f-row"><span>M3U8 Yayin Adresleri <small>(Her satira 1 link)</small></span><textarea id="chUrls" rows="4" required spellcheck="false"></textarea></label>
+        <div class="f-grid"><label class="f-row"><span>Logo URL</span><input type="text" id="chLogo" spellcheck="false"></label><label class="f-row"><span>Referer</span><input type="text" id="chRef" spellcheck="false"></label></div>
+        <div class="f-actions"><button type="button" id="btnChDelete" class="btn-danger hidden">Sil / Varsayilana Dondur</button><div class="spacer"></div><button type="button" id="btnChCancel" class="btn-ghost">Iptal</button><button type="submit" class="btn">Kaydet</button></div>
+      </form>
+    </div>
+  </div>
+
+  <aside id="settings" class="hidden">
+    <div class="s-head"><h2>Ayarlar</h2><button id="btnSClose" class="icon-btn"><svg width="17" height="17"><use href="#i-x"/></svg></button></div>
+    <h3>Performans ve donanim</h3>
+    <label class="row"><span>Dusuk sistem performans modu<small>Hafif animasyonlar ve dusuk RAM</small></span><span class="switch"><input type="checkbox" id="setLow"><i></i></span></label>
+    <label class="row"><span>Donanim hizlandirma (GPU)<small>Yeniden baslatmada gecerli</small></span><span class="switch"><input type="checkbox" id="setHw"><i></i></span></label>
+    <label class="row col"><span>Tampon bellegi (DVR): <b id="bufVal"></b> sn</span><input type="range" id="setBuffer" min="15" max="180" step="5"></label>
+    <h3>Baslangic ve gorunum</h3>
+    <label class="row"><span>Acilista son kanali baslat</span><span class="switch"><input type="checkbox" id="setAuto"><i></i></span></label>
+    <label class="row col"><span>Arayuz olcegi: <b id="scaleVal"></b>%</span><input type="range" id="setScale" min="80" max="130" step="5"></label>
+    <label class="row col"><span>Tema parlakligi: <b id="brightVal"></b>%</span><input type="range" id="setBright" min="50" max="100" step="5"></label>
+    <h3>Kanal baglantilari</h3>
+    <label class="row"><span>Sadece calisan kanallari goster<small id="deadInfo">Otomatik dogrulanir</small></span><span class="switch"><input type="checkbox" id="setHide"><i></i></span></label>
+    <div style="display:flex;flex-direction:column;gap:.5rem;margin-top:.35rem"><button id="btnTest" class="btn">Baglantilari simdi test et</button><button id="btnSyncIptv" class="btn-ghost">Guncel Turksat Listesini Cek (iptv-org TR)</button></div>
+    <p id="testInfo" class="muted" style="margin-top:.4rem"></p>
+    <h3>Kaynak yonetimi</h3>
+    <label class="row col"><span>channels.json adresi</span><input type="text" id="setUrl" placeholder="https://raw.githubusercontent.com/.../channels.json" spellcheck="false"></label>
+    <label class="row"><span>Acilista sessizce guncelle</span><span class="switch"><input type="checkbox" id="setUpd"><i></i></span></label>
+    <button id="btnUpdate" class="btn">Kanal listesini guncelle</button>
+    <h3>Kisayollar</h3>
+    <ul class="keys"><li><kbd>Yukari</kbd>/<kbd>Asagi</kbd> Kanal | <kbd>Sol</kbd>/<kbd>Sag</kbd> 15 sn sar</li><li><kbd>F</kbd> Tam ekran | <kbd>M</kbd> Sessiz | <kbd>Bosluk</kbd> Duraklat</li><li><kbd>Esc</kbd> Geri | <kbd>Ctrl+F</kbd> Ara</li></ul>
+  </aside>
+  <div id="toast"></div><div id="notice"></div>
+</div>
+<script src="hls.min.js"></script><script src="app.js"></script>
+</body></html>
